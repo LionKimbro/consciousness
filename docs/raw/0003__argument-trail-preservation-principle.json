@@ -1,0 +1,69 @@
+{
+  "document": {
+    "document-id": "consciousness.argument-trail.principle.v1",
+    "title": "Argument Trail Preservation Principle",
+    "tags": [
+      "consciousness",
+      "reasoning",
+      "principle",
+      "argument-tracking",
+      "breadcrumb"
+    ],
+    "type": {
+      "logical": {
+        "base": "file",
+        "format": "json",
+        "encoding": "utf-8"
+      },
+      "semantic": {
+        "base": "reference"
+      }
+    },
+    "purpose": "Define the requirement that reasoning paths must be preserved alongside decisions, so that future participants can re-walk arguments and understand why conclusions were reached."
+  },
+
+  "principle": {
+    "name": "argument-trail-preservation",
+    "statement": "A decision (such as rejecting or accepting an argument) is not sufficient on its own; the reasoning path that led to that decision must also be preserved so that it can be re-understood and re-evaluated in future discussions.",
+
+    "motivation": [
+      "Decisions without reasoning become opaque and dogmatic.",
+      "Future participants (including LLMs) cannot meaningfully engage with a conclusion they have not seen developed.",
+      "Arguments often fail at specific points; preserving those points prevents repetition and mischaracterization.",
+      "A rejected argument may contain valuable intuitions that should not be lost."
+    ],
+
+    "requirements": [
+      "When an argument is rejected, record the reasoning path that led to its rejection.",
+      "Identify the breakpoint where the argument fails or becomes insufficient.",
+      "State the rejection basis: why the breakpoint is decisive.",
+      "Preserve any surviving intuitions or partial truths that remain compelling after rejection."
+    ],
+
+    "components": {
+      "argument-trail": "A structured or semi-structured record of the development of an argument over time.",
+      "breakpoint": "The specific step, assumption, or transition where the argument fails or becomes insufficient.",
+      "rejection-basis": "The reason why the breakpoint invalidates or undermines the argument.",
+      "surviving-intuition": "Any insight or intuition that remains valuable even though the argument itself is rejected."
+    },
+
+    "implications": [
+      "Some relitigation is necessary: participants may need to re-walk an argument trail to understand it.",
+      "Reintroduction of arguments is allowed if it engages meaningfully with the recorded trail.",
+      "Arguments should not be dismissed purely by reference to prior rejection without access to the reasoning behind it.",
+      "The system prioritizes understanding over premature closure."
+    ],
+
+    "non-goals": [
+      "This principle does not require exhaustive formal proofs.",
+      "This principle does not prohibit evolving or revisiting previously rejected arguments.",
+      "This principle does not enforce a rigid structure; trails may be informal as long as they are intelligible."
+    ],
+
+    "relationship-to-other-principles": [
+      "Extends 'never lose decisions' by requiring preservation of reasoning, not just outcomes.",
+      "Supports breadcrumb-trail tracking by enriching it with explanatory depth.",
+      "Enables meaningful enforcement of 'do not reintroduce rejected arguments without variation'."
+    ]
+  }
+}

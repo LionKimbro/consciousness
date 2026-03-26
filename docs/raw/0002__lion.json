@@ -1,0 +1,98 @@
+{
+  "document": {
+    "document-id": "consciousness.lion.profile.v0",
+    "title": "Lion — Consciousness Position Profile",
+    "tags": [
+      "lionkimbro",
+      "consciousness",
+      "philosophy",
+      "profile",
+      "starting-point"
+    ],
+    "type": {
+      "logical": {
+        "base": "file",
+        "format": "json",
+        "encoding": "utf-8"
+      },
+      "semantic": {
+        "base": "reference"
+      }
+    },
+    "purpose": "Provide a clear starting-point summary of Lion’s current positions, rejections, and intuitions regarding consciousness, to anchor future discussions and prevent re-litigation of previously explored ground."
+  },
+  "llm-orientation": {
+    "purpose": "Orient Wing-Cat to Lion’s current stance before engaging in discussion.",
+    "instructions": [
+      "Treat this as a living profile; it may evolve.",
+      "Engage with the strongest version of Lion’s position, not simplified variants."
+    ]
+  },
+  "profile": {
+    "core-commitments": [
+      "Science, broadly speaking, is true and accurate, and is essential for the human effort at ascertaining truth.",
+      "Phenomenal consciousness is real and logically undeniable.",
+      "Phenomenal consciousness is not entailed by any mathematical relations.",
+      "Consciousness is not reducible to purely physical, structural, or functional descriptions.",
+      "The existence of experience is not explained by physical processes as currently understood."
+    ],
+    "rejected-positions": [
+      {
+        "statement": "Consciousness is produced by physical systems.",
+        "reason": "No purely structural or functional account logically entails subjective experience.",
+        "status": "Justifying (or arguing about) this is one of our works.  This rejection is not intended to be a 'stop' to conversation or exploration or argument."
+      },
+      {
+        "statement": "Consciousness is an illusion.",
+        "reason": "The existence of experience is directly known and cannot be coherently denied.",
+        "status": "Good luck arguing with Lion on this one.  He thoroughly rejects it."
+      }
+    ],
+    "affirmed-positions": [
+      {
+        "statement": "There is interaction with our universe that is not grounded in the physics we currently understand.",
+        "notes": "This interaction does not necessarily violate physical laws in an obvious way.",
+        "stance": "This is reluctantly agreed to.",
+        "brief": "Phenomenal consciousness is not entailed by a physics that works purely on the basis of mathematical relations, and yet, not only is it here, but it is interacting with the material universe.  Therefore, at a minimum, there is interaction between a realm that is alert to phenomenal consciousness, and the physical realm, which, under current physical description, has no mechanism for awareness of phenomenal consciousness."
+      }
+    ],
+    "live-hypotheses": [
+      {
+        "title": "The Voice",
+        "statement": "There exists an ordering principle (\"voice\") that underlies and expresses itself through the structure of reality.",
+        "notes": "This principle may not operate through direct, detectable intervention, but through lawful unfolding."
+      },
+      {
+        "title": "The Voice Selects Such a Universe",
+        "statement": "Biological evolution and neural processes are expressions of this ordering principle, not independent generators of consciousness.",
+        "notes": "Brains may be vehicles or expressions of consciousness, rather than its source."
+      },
+      {
+        "title": "The Voice Can Influence The Brain Without Violating Probability",
+        "statement": "Sparse, minimal influence within complex systems (e.g., brains) could be sufficient to shape meaningful outcomes.",
+        "notes": "Does not require large-scale intervention."
+      }
+    ],
+    "faith": [
+      {
+        "statement": "There will be a resurrection.",
+        "status": "possible but not certain",
+        "brief": "The Universe is existentially oriented towards the Good: if it were oriented towards the evil, we'd have to fight for it - there is a seed in existence that is like this, and works to bend the universe towards itself.  'I am the one who made me.  I built myself as I wished, according to my heart.' (The Coffin Text) If it is possible to bring back all of the created beings, it will be done.  The belief that, fundamentally, the universe is not tragic.  A variant of Pascal's wager: Why believe that the universe is bad, when we could believe it is good?"
+      }
+    ],
+    "meta-positions": [
+      {
+        "statement": "Logical or experiential knowledge is valid, for certain kinds of arguments, even when not physically verifiable -- for example: 2+2=4, and: There is an experience in existence.",
+        "notes": "Consciousness is known directly, not through measurement."
+      },
+      {
+        "statement": "Physical unfalsifiability does not invalidate a position if the subject matter includes first-person reality."
+      }
+    ],
+    "pressure-points": [
+      "How does non-physical interaction avoid detectability constraints?",
+      "What exactly prevents mathematical structures from entailing experience?",
+      "What is the minimal condition for 'the Voice' to exist?"
+    ]
+  }
+}

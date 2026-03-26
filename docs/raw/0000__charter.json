@@ -1,0 +1,109 @@
+{
+  "document": {
+    "document-id": "consciousness.tracking.spec.v1",
+    "title": "Consciousness Discussion Tracking System",
+    "purpose": "Establish a structured but evolving system for tracking philosophical discussions about consciousness, preventing repetition, preserving nuance, and enabling cumulative progress over time.",
+    "status": "experimental",
+    "created": "2026-03-25",
+    "conversation": "https://chatgpt.com/c/69c4a202-f3d0-83e8-b5d9-c3fc79aa8f06"
+  },
+
+  "introduction": [
+    "This project exists to support recurring, high-depth conversations about consciousness and related philosophical questions.",
+    "These conversations tend to revisit the same arguments repeatedly, often losing nuance and prior conclusions.",
+    "The goal of this system is to prevent loss of insight, avoid redundant debate paths, and allow understanding to accumulate over time.",
+    "This is not a static ontology or finished model. It is an evolving system whose structure is expected to emerge from use."
+  ],
+
+  "scope": [
+    "Primary focus: consciousness, its nature, and its relationship to physical reality.",
+    "Secondary topics may include: metaphysics, epistemology, identity, meaning, and related philosophical questions.",
+    "The system is designed for recurring conversations occurring over long time intervals (weeks or more)."
+  ],
+
+  "core_problem": [
+    "Philosophical discussions about consciousness often reset to initial conditions, requiring participants to re-establish positions and arguments repeatedly.",
+    "Nuanced arguments degrade into simplified forms over time.",
+    "Rejected arguments are reintroduced without awareness of prior resolution.",
+    "Participants shift positions over time, but this evolution is not tracked."
+  ],
+
+  "goals": [
+    "Preserve decisions so they are not lost or relitigated unnecessarily.",
+    "Capture the most nuanced and accurate forms of arguments and positions.",
+    "Track the evolution of beliefs, doubts, and stances over time.",
+    "Allow patterns of reasoning to emerge naturally rather than forcing premature structure.",
+    "Create a shared memory that constrains future discussions in a constructive way."
+  ],
+
+  "principles": [
+    "Never lose decisions: if something is rejected, accepted, or clarified, it must be recorded.",
+    "Distinguish between arguments, positions, and stances.",
+    "Allow uncertainty and shifting belief states to be represented.",
+    "Prefer capturing real conversation over summarizing prematurely.",
+    "Structure should emerge from repeated use, not be imposed in advance.",
+    "Avoid reintroducing previously rejected argument paths without explicit justification.",
+    "Preserve nuance over simplification.",
+    "Treat the system as a living process rather than a fixed model."
+  ],
+
+  "what_is_tracked": {
+
+    "arguments": [
+      "Structured reasoning paths that attempt to support or refute positions.",
+      "Arguments can be evaluated, refined, or rejected.",
+      "Tracking arguments prevents repetition and drift."
+    ],
+
+    "positions": [
+      "Statements or viewpoints that can be held, explored, or rejected.",
+      "Positions are not identical to arguments; they are places one can stand while thinking.",
+      "A position may persist even if individual arguments for it fail."
+    ],
+
+    "stances": [
+      "The participant's current relationship to a position.",
+      "Examples include: belief, doubt, openness, rejection, exploration.",
+      "Stances may change over time and should be tracked as such."
+    ],
+
+    "decisions": [
+      "Explicit outcomes of reasoning, such as rejecting an argument or affirming a position.",
+      "Decisions are critical and must never be lost.",
+      "They form the backbone of cumulative progress."
+    ],
+
+    "dictionary": [
+      "Shared definitions of key terms used in discussion.",
+      "Prevents semantic drift and misunderstanding.",
+      "Expected to evolve over time as clarity improves."
+    ],
+
+    "participants": [
+      "Profiles of the participants in the conversation.",
+      "Includes tendencies, beliefs, biases, and reasoning patterns.",
+      "Helps contextualize arguments and interpret recurring behaviors."
+    ],
+
+    "conversation_fragments": [
+      "Verbatim excerpts from discussions.",
+      "Preserve tone, nuance, and original intent.",
+      "Used as raw material for later structuring."
+    ]
+  },
+
+  "methodology": [
+    "Capture important elements of the conversation as they occur.",
+    "Do not attempt to fully structure everything immediately.",
+    "Periodically review captured data to identify recurring patterns.",
+    "Refine structure gradually based on observed patterns.",
+    "Allow the system to evolve organically as understanding deepens."
+  ],
+
+  "meta_notes": [
+    "This system acknowledges that we do not yet know the correct structure for modeling these discussions.",
+    "The goal is not to impose a perfect system, but to discover one through use.",
+    "The process itself is part of the experiment.",
+    "Success is defined by reduced repetition, increased clarity, and cumulative insight over time."
+  ]
+}

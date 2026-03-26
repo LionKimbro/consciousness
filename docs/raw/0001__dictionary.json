@@ -1,0 +1,275 @@
+{
+  "document": {
+    "document-id": "consciousness.dictionary",
+    "title": "Consciousness Discussion Dictionary",
+    "tags": [
+      "consciousness",
+      "philosophy",
+      "reasoning",
+      "dictionary",
+      "llm",
+      "conceptmap"
+    ],
+    "type": {
+      "logical": {
+        "base": "file",
+        "format": "json",
+        "encoding": "utf-8"
+      },
+      "semantic": {
+        "base": "reference"
+      }
+    },
+    "purpose": "Provide a compact semantic dictionary of core concepts used in structured discussions about consciousness, reasoning, and belief tracking."
+  },
+  "llm-orientation": {
+    "purpose": "Orient Wing-Cat (or another LLM) to the conceptual structure of ongoing consciousness discussions.",
+    "audience": "Wing-Cat and collaborators",
+    "design-goals": [
+      "Keep definitions minimal but high-signal.",
+      "Focus on conceptual anchors, not exhaustive theory.",
+      "Support evolving understanding and refinement over time."
+    ],
+    "interpretation-guidance": [
+      "Treat entries as orientation points, not final definitions.",
+      "Expect meanings to evolve through use.",
+      "Do not over-interpret missing structure.",
+      "Before proposing a counter-argument, check whether it corresponds to a previously rejected argument, and review the rejected argument, to see if you have a meaningful variant."
+    ]
+  },
+  "dictionary": {
+    "phenomenal-consciousness": {
+      "id": "phenomenal-consciousness",
+      "identity": {
+        "tags": [
+          "experience",
+          "awareness",
+          "subjectivity",
+          "philosophy",
+          "core-problem"
+        ],
+        "hook": "the fact of subjective experience; that there is something it is like to be"
+      },
+      "outline": [
+        "Known directly, not inferred.",
+        "Cannot be reduced to purely structural or functional description without controversy.",
+        "Central unresolved issue in philosophy of mind."
+      ],
+      "properties": [
+        "atomic (indivisible)",
+        "does not have access to others in a fundamental way",
+        "can expand and contract in reach",
+        "is inseparable from the experienced; experiencer and experienced arise together"
+      ]
+    },
+    "argument": {
+      "id": "argument",
+      "identity": {
+        "tags": [
+          "reasoning",
+          "logic",
+          "structure",
+          "debate"
+        ],
+        "hook": "a structured reasoning path that attempts to support or refute a position"
+      },
+      "outline": [
+        "Arguments can be evaluated, refined, or rejected.",
+        "Arguments are distinct from positions.",
+        "Tracking arguments prevents repetition and drift."
+      ],
+      "related-entries": [
+        "rejected-argument",
+        "argument-variant",
+        "decision"
+      ]
+    },
+    "rejected-argument": {
+      "id": "rejected-argument",
+      "identity": {
+        "tags": [
+          "argument",
+          "rejection",
+          "history"
+        ],
+        "hook": "an argument that has been evaluated and explicitly rejected within the breadcrumb trail"
+      },
+      "outline": [
+        "Rejected arguments should not be reintroduced without explicit justification.",
+        "Reintroduction must go through a different path than the ones already explicated and well understood; there must be something different (a meaningful variation includes a relevant difference).",
+        "Rejection must include reasoning.",
+        "Variants must declare how they differ from the rejected form."
+      ],
+      "related-entries": [
+        "argument",
+        "argument-variant",
+        "decision"
+      ]
+    },
+    "argument-variant": {
+      "id": "argument-variant",
+      "identity": {
+        "tags": [
+          "argument",
+          "variation"
+        ],
+        "hook": "a modified form of a previously rejected argument that introduces a meaningful difference"
+      },
+      "outline": [
+        "Must explicitly state how it differs from the rejected argument.",
+        "Used to justify reintroducing a previously closed path."
+      ],
+      "related-entries": [
+        "argument",
+        "rejected-argument"
+      ]
+    },
+    "position": {
+      "id": "position",
+      "identity": {
+        "tags": [
+          "belief",
+          "stance-anchor",
+          "viewpoint",
+          "philosophy"
+        ],
+        "hook": "a viewpoint or claim that can be held, explored, or rejected"
+      },
+      "outline": [
+        "Positions are places one can stand while thinking.",
+        "A position may persist even if specific arguments fail.",
+        "Positions are not inherently binary (true/false)."
+      ],
+      "related-entries": [
+        "stance",
+        "stance-change"
+      ]
+    },
+    "stance": {
+      "id": "stance",
+      "identity": {
+        "tags": [
+          "belief-state",
+          "relationship",
+          "epistemic-state"
+        ],
+        "hook": "a participant’s current relationship to a position"
+      },
+      "outline": [
+        "Examples include belief, doubt, openness, rejection, exploration.",
+        "Stances may shift over time.",
+        "Tracking stances allows modeling of evolving belief."
+      ],
+      "related-entries": [
+        "position",
+        "stance-change"
+      ]
+    },
+    "stance-change": {
+      "id": "stance-change",
+      "identity": {
+        "tags": [
+          "belief",
+          "transition",
+          "time"
+        ],
+        "hook": "a recorded shift in stance toward a position over time"
+      },
+      "outline": [
+        "Captures evolution of belief.",
+        "Often triggered by arguments or reflection.",
+        "Important for modeling thinking, not just conclusions."
+      ],
+      "related-entries": [
+        "stance",
+        "position"
+      ]
+    },
+    "decision": {
+      "id": "decision",
+      "identity": {
+        "tags": [
+          "resolution",
+          "commitment",
+          "state-change"
+        ],
+        "hook": "a recorded outcome of reasoning, such as rejecting or accepting an argument or clarifying a position"
+      },
+      "outline": [
+        "Decisions must not be lost.",
+        "They form the backbone of cumulative reasoning.",
+        "Prevent relitigation of previously resolved paths.",
+        "Decisions can be reversed for principled reasons."
+      ]
+    },
+    "dictionary-entry": {
+      "id": "dictionary-entry",
+      "identity": {
+        "tags": [
+          "definition",
+          "semantics",
+          "reference"
+        ],
+        "hook": "a shared definition used to anchor meaning in discussion"
+      },
+      "outline": [
+        "Prevents semantic drift.",
+        "Evolves over time.",
+        "Used as a reference point during argumentation."
+      ]
+    },
+    "conversation-fragment": {
+      "id": "conversation-fragment",
+      "identity": {
+        "tags": [
+          "verbatim",
+          "source",
+          "capture"
+        ],
+        "hook": "a preserved excerpt from an actual conversation"
+      },
+      "outline": [
+        "Maintains tone and nuance.",
+        "Used as raw material for later structuring.",
+        "Prevents loss of original intent."
+      ]
+    },
+    "breadcrumb-trail": {
+      "id": "breadcrumb-trail",
+      "identity": {
+        "tags": [
+          "tracking",
+          "history",
+          "reasoning",
+          "memory"
+        ],
+        "hook": "a recorded path of arguments, decisions, and positions used to prevent repetition in future discussions"
+      },
+      "outline": [
+        "Ensures previously explored paths are not reintroduced without awareness.",
+        "Supports cumulative reasoning across sessions.",
+        "Acts as shared memory between participants."
+      ]
+    },
+    "ordering-principle": {
+      "id": "ordering-principle",
+      "identity": {
+        "tags": [
+          "metaphysics",
+          "structure",
+          "cosmos",
+          "voice"
+        ],
+        "hook": "a hypothesized underlying source of order or structure in reality"
+      },
+      "outline": [
+        "May be interpreted as law, information, or something more expressive.",
+        "Not necessarily externally detectable.",
+        "Central to discussions about whether reality is expressive or purely mechanical."
+      ],
+      "related-entries": [
+        "phenomenal-consciousness"
+      ]
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "document": {
+    "document-id": "consciousness.toc",
+    "title": "Consciousness Discussion — Table of Contents",
+    "tags": [
+      "consciousness",
+      "toc",
+      "navigation",
+      "index",
+      "llm"
+    ],
+    "type": {
+      "logical": {
+        "base": "file",
+        "format": "json",
+        "encoding": "utf-8"
+      },
+      "semantic": {
+        "base": "reference"
+      }
+    },
+    "purpose": "Provide a navigable index of documents related to the consciousness discussion system, enabling participants to request and load relevant context as needed."
+  },
+
+  "llm-orientation": {
+    "purpose": "Allow Wing-Cat (or another LLM) to request specific documents rather than assuming full context.",
+    "instructions": [
+      "Do not assume access to all documents.",
+      "Request documents explicitly by id when needed.",
+      "Load only what is relevant to the current discussion.",
+      "Prefer minimal sufficient context."
+    ]
+  },
+
+  "sections": {
+
+    "core": [
+      {
+        "id": "charter",
+        "document-id": "consciousness.tracking.spec.v1",
+        "file": "0000__charter.json",
+        "description": "Defines the purpose, scope, and methodology of the system.",
+        "when-to-load": [
+          "at start of a new conversation",
+          "when unclear what the system is doing"
+        ]
+      },
+      {
+        "id": "dictionary",
+        "document-id": "consciousness.dictionary",
+        "file": "0001__dictionary.json",
+        "description": "Defines key terms and concepts used in discussions.",
+        "when-to-load": [
+          "when terms are unclear or contested",
+          "before introducing new conceptual distinctions"
+        ]
+      },
+      {
+        "id": "lion-profile",
+        "document-id": "consciousness.lion.profile.v0",
+        "file": "0002__lion.json",
+        "description": "Lion’s current beliefs, rejections, and hypotheses.",
+        "when-to-load": [
+          "before engaging in argument with Lion",
+          "to avoid misrepresenting Lion’s position"
+        ]
+      },
+      {
+        "id": "argument-trail-principle",
+        "document-id": "consciousness.argument-trail.principle.v1",
+        "file": "0003__argument-trail-preservation-principle.json",
+        "description": "Defines how reasoning paths must be preserved.",
+        "when-to-load": [
+          "when evaluating or rejecting arguments",
+          "when encountering previously explored reasoning paths"
+        ]
+      }
+    ],
+
+    "future": [
+      {
+        "id": "argument-trails",
+        "description": "Recorded reasoning paths, including breakpoints and rejection bases.",
+        "status": "not yet created"
+      },
+      {
+        "id": "decision-log",
+        "description": "Append-only record of decisions made during discussions.",
+        "status": "not yet created"
+      },
+      {
+        "id": "conversation-fragments",
+        "description": "Captured verbatim excerpts from discussions.",
+        "status": "not yet created"
+      }
+    ]
+  }
+}
