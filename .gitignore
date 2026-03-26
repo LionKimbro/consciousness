@@ -1,16 +1,22 @@
+# Ignore machine-local tooling and build artifacts.
+# Track canonical documents, projections, indexes, and other shared reasoning artifacts.
+
 __pycache__/
 *.py[cod]
-*.egg-info/
-dist/
-build/
-.eggs/
-*.egg
+
 .env
 venv/
 .venv/
-.local/
+
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+
 .claude/
 .focus-explorer/
+.local/
 .pycard/
-.zookeep/
+
 zookeeper-report.json
